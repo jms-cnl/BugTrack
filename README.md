@@ -1,28 +1,72 @@
 # BugTrack
 
-BugTrack is a cross-platform bug and issue tracking application built
-with Flutter. It provides a clean, modern interface for recording,
-managing, and monitoring software defects throughout their lifecycle.
+```{=html}
+<p align="center">
+```
+`<b>`{=html}A modern cross-platform bug tracking application built with
+Flutter.`</b>`{=html}`<br>`{=html} Designed for efficiently managing
+software issues through a clean, responsive desktop interface.
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+`<img src="https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white">`{=html}
+`<img src="https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart&logoColor=white">`{=html}
+`<img src="https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white">`{=html}
+`<img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Android-success">`{=html}
+```{=html}
+</p>
+```
+## Overview
 
-## Features
+BugTrack is a Flutter-based desktop application that streamlines bug
+reporting and issue management. It enables teams to create, organize,
+monitor, and analyze software defects using a responsive interface
+backed by a local SQLite database.
 
--   📊 Dashboard with bug statistics and recent activity
--   🐞 Bug management (Create, View, Edit, Delete)
+## ✨ Features
+
+-   📊 Dashboard with real-time bug metrics
+-   🐞 Create, edit, update, and delete bug reports
+-   🔍 Search and filter bugs
 -   📈 Reports and analytics
--   🌙 Light and Dark mode
--   💾 Local SQLite database
--   📄 CSV export
--   📝 Activity logging
--   🖥️ Responsive layout for Windows and desktop devices
+-   📝 Activity log tracking
+-   📄 Export reports to CSV
+-   💾 SQLite local database
+-   🌙 Light and Dark Mode
+-   🖥️ Responsive desktop interface
 
-## Tech Stack
+## 📸 Screenshots
 
--   Flutter
--   Dart
--   SQLite
--   Provider (State Management)
+### Dashboard
 
-## Project Structure
+![Dashboard](assets/dashboard.png)
+
+### Bug List
+
+![Bug List](assets/bug-list.png)
+
+### Reports
+
+![Reports](assets/reports.png)
+
+### Settings
+
+![Settings](assets/settings.png)
+
+## 🛠 Tech Stack
+
+  Technology        Purpose
+  ----------------- ----------------------
+  Flutter           Cross-platform UI
+  Dart              Programming Language
+  SQLite            Local Database
+  Provider          State Management
+  Material Design   UI Components
+
+## 📁 Project Structure
 
 ``` text
 lib/
@@ -36,25 +80,25 @@ lib/
 └── widgets/
 ```
 
-## Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 
--   Flutter SDK 3.44 or later
+-   Flutter SDK 3.44+
 -   Dart SDK
--   Visual Studio (Windows Desktop Development)
--   Android Studio (optional for Android)
+-   Visual Studio (Desktop Development with C++)
+-   Android Studio (optional)
 
 ### Installation
 
 ``` bash
-git clone <repository-url>
+git clone https://github.com/jms-cnl/BugTrack.git
 cd BugTrack
 flutter pub get
 flutter run
 ```
 
-## Build
+### Build
 
 ``` bash
 flutter build windows
@@ -66,6 +110,18 @@ or
 flutter build apk
 ```
 
-## License
+## 🗺️ Roadmap
 
-This project is intended for educational and portfolio purposes.
+-   Authentication & User Roles
+-   Screenshot Attachments
+-   Advanced Charts
+-   Notifications
+-   Cloud Synchronization
+
+## 📄 License
+
+Released for educational and portfolio purposes.
+
+------------------------------------------------------------------------
+
+Made with ❤️ using Flutter.
